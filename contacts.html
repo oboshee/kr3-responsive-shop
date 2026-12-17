@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — LarpClothes</title>
+  <meta name="description" content="Контактная информация магазина LarpClothes: адрес, телефон, e-mail, форма обратной связи.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-header__logo">LarpClothes</a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a href="index.html" class="site-nav__link">Главная</a></li>
+          <li class="site-nav__item"><a href="catalog.html" class="site-nav__link">Каталог</a></li>
+          <li class="site-nav__item"><a href="product.html" class="site-nav__link">Товар</a></li>
+          <li class="site-nav__item"><a href="order.html" class="site-nav__link">Заявка</a></li>
+          <li class="site-nav__item"><a href="contacts.html" class="site-nav__link site-nav__link--active">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <h1 class="page-title">Контакты</h1>
+
+    <section class="contacts">
+      <div class="contacts__info">
+        <h2 class="contacts__title">Наш магазин</h2>
+        <p class="contacts__text">г. Москва, ул. Покровка, д. 15</p>
+        <p class="contacts__text">Телефон: <a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+        <p class="contacts__text">E-mail: <a href="mailto:info@larpclothes.ru">info@larpclothes.ru</a></p>
+        <p class="contacts__text">Время работы: ежедневно, 12:00–21:00</p>
+      </div>
+
+      <form class="order-form" action="#" method="post" data-success="Сообщение отправлено! Мы ответим на ваш e-mail.">
+        <h2 class="order-form__title">Форма обратной связи</h2>
+        <div class="order-form__field">
+          <label for="c-name" class="order-form__label">Имя *</label>
+          <input type="text" id="c-name" name="name" class="order-form__input" required>
+        </div>
+        <div class="order-form__field">
+          <label for="c-email" class="order-form__label">E-mail *</label>
+          <input type="email" id="c-email" name="email" class="order-form__input" required>
+        </div>
+        <div class="order-form__field">
+          <label for="c-message" class="order-form__label">Сообщение *</label>
+          <textarea id="c-message" name="message" class="order-form__textarea" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="button button--primary">Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <a href="#" class="back-to-top" aria-label="Наверх">↑</a>
+
+  <footer class="site-footer">
+    <nav class="site-footer__nav" aria-label="Быстрые ссылки">
+      <a href="index.html#advantages" class="site-footer__link">Преимущества</a>
+      <a href="index.html#popular" class="site-footer__link">Популярные товары</a>
+      <a href="index.html#contacts" class="site-footer__link">Контакты</a>
+    </nav>
+    <p class="site-footer__text">© 2026 LarpClothes. Все права защищены.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

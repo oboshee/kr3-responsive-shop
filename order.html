@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оформить заявку — LarpClothes</title>
+  <meta name="description" content="Оставьте заявку на покупку одежды. Укажите имя, контакты и пожелания.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-header__logo">LarpClothes</a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a href="index.html" class="site-nav__link">Главная</a></li>
+          <li class="site-nav__item"><a href="catalog.html" class="site-nav__link">Каталог</a></li>
+          <li class="site-nav__item"><a href="product.html" class="site-nav__link">Товар</a></li>
+          <li class="site-nav__item"><a href="order.html" class="site-nav__link site-nav__link--active">Заявка</a></li>
+          <li class="site-nav__item"><a href="contacts.html" class="site-nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <h1 class="page-title">Оформление заявки</h1>
+
+    <form class="order-form order-form--full" action="#" method="post">
+      <div class="order-form__field">
+        <label for="name" class="order-form__label">Имя *</label>
+        <input type="text" id="name" name="name" class="order-form__input" required>
+      </div>
+
+      <div class="order-form__field">
+        <label for="email" class="order-form__label">E-mail *</label>
+        <input type="email" id="email" name="email" class="order-form__input" required>
+      </div>
+
+      <div class="order-form__field">
+        <label for="phone" class="order-form__label">Телефон *</label>
+        <input type="tel" id="phone" name="phone" class="order-form__input" required>
+      </div>
+
+      <div class="order-form__field">
+        <label for="product" class="order-form__label">Товар *</label>
+        <select id="product" name="product" class="order-form__select" required>
+          <option value="" disabled selected>Выберите товар</option>
+          <option value="hoodie-tribal">Зип-худи Tribal number nine</option>
+          <option value="jeans-dior">Джинсы Dior by Hedi Slimane</option>
+          <option value="tee-hysteric">Футболка Hysteric Glamour</option>
+          <option value="hoodie-shield">Худи shield number nine</option>
+          <option value="sneakers-undercover">Кеды Undercover</option>
+        </select>
+      </div>
+
+      <div class="order-form__field">
+        <label for="comment" class="order-form__label">Комментарий</label>
+        <textarea id="comment" name="comment" class="order-form__textarea" rows="4"></textarea>
+      </div>
+
+      <div class="order-form__field order-form__field--checkbox">
+        <input type="checkbox" id="agree" name="agree" class="order-form__checkbox" required>
+        <label for="agree" class="order-form__label order-form__label--checkbox">
+          Согласен на обработку персональных данных *
+        </label>
+      </div>
+
+      <div class="order-form__actions">
+        <button type="submit" class="button button--primary">Отправить заявку</button>
+        <button type="reset" class="button button--secondary">Очистить</button>
+      </div>
+    </form>
+  </main>
+
+  <a href="#" class="back-to-top" aria-label="Наверх">↑</a>
+
+  <footer class="site-footer">
+    <nav class="site-footer__nav" aria-label="Быстрые ссылки">
+      <a href="index.html#advantages" class="site-footer__link">Преимущества</a>
+      <a href="index.html#popular" class="site-footer__link">Популярные товары</a>
+      <a href="index.html#contacts" class="site-footer__link">Контакты</a>
+    </nav>
+    <p class="site-footer__text">© 2026 LarpClothes. Все права защищены.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

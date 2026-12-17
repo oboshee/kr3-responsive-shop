@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — LarpClothes</title>
+  <meta name="description" content="Каталог популярной одежды: худи, джинсы, футболки и обувь.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-header__logo">LarpClothes</a>
+      <nav class="site-nav" aria-label="Основное меню">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a href="index.html" class="site-nav__link">Главная</a></li>
+          <li class="site-nav__item"><a href="catalog.html" class="site-nav__link site-nav__link--active">Каталог</a></li>
+          <li class="site-nav__item"><a href="product.html" class="site-nav__link">Товар</a></li>
+          <li class="site-nav__item"><a href="order.html" class="site-nav__link">Заявка</a></li>
+          <li class="site-nav__item"><a href="contacts.html" class="site-nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <h1 class="page-title">Каталог товаров</h1>
+
+    <div class="catalog-layout">
+      <span class="catalog-layout__anchor" id="f-all"></span><span class="catalog-layout__anchor" id="f-hoodies"></span><span class="catalog-layout__anchor" id="f-jeans"></span><span class="catalog-layout__anchor" id="f-tees"></span><span class="catalog-layout__anchor" id="f-shoes"></span>
+      <!-- Sticky-фильтры: работают на CSS :target -->
+      <aside class="catalog-filters">
+        <h2 class="catalog-filters__title">Категории</h2>
+        <ul class="catalog-filters__list">
+          <li class="catalog-filters__item"><a href="#f-all" class="catalog-filters__link">Все товары</a></li>
+          <li class="catalog-filters__item"><a href="#f-hoodies" class="catalog-filters__link">Худи и свитшоты</a></li>
+          <li class="catalog-filters__item"><a href="#f-jeans" class="catalog-filters__link">Джинсы</a></li>
+          <li class="catalog-filters__item"><a href="#f-tees" class="catalog-filters__link">Футболки</a></li>
+          <li class="catalog-filters__item"><a href="#f-shoes" class="catalog-filters__link">Обувь</a></li>
+        </ul>
+      </aside>
+
+      <!-- Сетка карточек -->
+      <div class="catalog-grid">
+        <article data-category="hoodies" class="product-card">
+          <div class="product-card__img-wrapper">
+            <img src="images/hoodie-pattern.jpg"
+                 srcset="images/hoodie-pattern-480.jpg 480w,
+                         images/hoodie-pattern-768.jpg 768w,
+                         images/hoodie-pattern.jpg 1400w"
+                 sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                 width="1400" height="1400" loading="lazy"
+                 alt="Зип-худи Tribal number nine" class="product-card__img">
+          </div>
+          <span class="product-card__badge">Хит</span>
+          <h2 class="product-card__title">Зип-худи Tribal number nine</h2>
+          <p class="product-card__description">Плотное худи на молнии с контрастным абстрактным принтом.</p>
+          <p class="product-card__price">8 900 ₽</p>
+          <a href="product-hoodie-tribal.html" class="button product-card__button">Подробнее</a>
+        </article>
+
+        <article data-category="jeans" class="product-card product-card--discount">
+          <div class="product-card__img-wrapper">
+            <img src="images/black-denim.jpg"
+                 srcset="images/black-denim-480.jpg 480w,
+                         images/black-denim-768.jpg 768w,
+                         images/black-denim.jpg 1200w"
+                 sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                 width="1200" height="1518" loading="lazy"
+                 alt="Джинсы Dior by Hedi Slimane" class="product-card__img">
+          </div>
+          <span class="product-card__badge">Скидка</span>
+          <h2 class="product-card__title">Джинсы Dior by Hedi Slimane</h2>
+          <p class="product-card__description">Винтажные джинсы с эффектом вощения и потертостями.</p>
+          <p class="product-card__price">12 500 ₽</p>
+          <a href="product.html" class="button product-card__button">Подробнее</a>
+        </article>
+
+        <article data-category="tees" class="product-card">
+          <div class="product-card__img-wrapper">
+            <img src="images/hysteric-tee.jpg"
+                 srcset="images/hysteric-tee-480.jpg 480w,
+                         images/hysteric-tee-768.jpg 768w,
+                         images/hysteric-tee.jpg 1024w"
+                 sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                 width="1024" height="1280" loading="lazy"
+                 alt="Футболка Hysteric Glamour" class="product-card__img">
+          </div>
+          <h2 class="product-card__title">Футболка Hysteric Glamour</h2>
+          <p class="product-card__description">Черная футболка с культовым принтом в стиле гранж.</p>
+          <p class="product-card__price">6 200 ₽</p>
+          <a href="product-tee.html" class="button product-card__button">Подробнее</a>
+        </article>
+
+        <article data-category="hoodies" class="product-card">
+          <div class="product-card__img-wrapper">
+            <img src="images/brown-hoodie.jpg"
+                 srcset="images/brown-hoodie-480.jpg 480w,
+                         images/brown-hoodie-768.jpg 768w,
+                         images/brown-hoodie-1200.jpg 1200w"
+                 sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                 width="2253" height="3000" loading="lazy"
+                 alt="Худи shield number nine" class="product-card__img">
+          </div>
+          <h2 class="product-card__title">Худи shield number nine</h2>
+          <p class="product-card__description">Выцветшее худи с принтом-гербом и состаренными деталями.</p>
+          <p class="product-card__price">9 500 ₽</p>
+          <a href="product-hoodie-shield.html" class="button product-card__button">Подробнее</a>
+        </article>
+
+        <article data-category="shoes" class="product-card">
+          <div class="product-card__img-wrapper">
+            <img src="images/undercover-sneakers.jpg"
+                 srcset="images/undercover-sneakers-480.jpg 480w,
+                         images/undercover-sneakers-768.jpg 768w,
+                         images/undercover-sneakers.jpg 852w"
+                 sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                 width="852" height="940" loading="lazy"
+                 alt="Кеды Undercover" class="product-card__img">
+          </div>
+          <span class="product-card__badge">Новинка</span>
+          <h2 class="product-card__title">Кеды «Undercover»</h2>
+          <p class="product-card__description">Чёрные кожаные кеды на кремовой подошве.</p>
+          <p class="product-card__price">24 000 ₽</p>
+          <a href="product-sneakers.html" class="button product-card__button">Подробнее</a>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <a href="#" class="back-to-top" aria-label="Наверх">↑</a>
+
+  <footer class="site-footer">
+    <nav class="site-footer__nav" aria-label="Быстрые ссылки">
+      <a href="index.html#advantages" class="site-footer__link">Преимущества</a>
+      <a href="index.html#popular" class="site-footer__link">Популярные товары</a>
+      <a href="index.html#contacts" class="site-footer__link">Контакты</a>
+    </nav>
+    <p class="site-footer__text">© 2026 LarpClothes. Все права защищены.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+@"
+.vscode/
+*.log
+Thumbs.db
+.DS_Store
+node_modules/
+*.tmp
+"@ | Set-Content -Encoding UTF8 .gitignore
